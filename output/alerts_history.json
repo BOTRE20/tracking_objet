@@ -1,0 +1,222 @@
+[
+  {
+    "zone": "zone_interdite",
+    "track_id": 0,
+    "class_name": "person",
+    "bbox": [
+      380.671630859375,
+      608.45068359375,
+      400.464111328125,
+      675.986328125
+    ],
+    "geolocation": {
+      "latitude": 6.176001123009354,
+      "longitude": 1.2140934203649159,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.176001123009354,1.2140934203649159"
+    },
+    "type": "ENTRY",
+    "frame": 40,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:11.729215",
+    "alert_id": 1,
+    "timestamp_readable": "2026-01-15 16:37:11"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 2,
+    "class_name": "person",
+    "bbox": [
+      363.0677185058594,
+      606.5888671875,
+      392.2584533691406,
+      684.612548828125
+    ],
+    "geolocation": {
+      "latitude": 6.176025624403518,
+      "longitude": 1.2140894361811168,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.176025624403518,1.2140894361811168"
+    },
+    "type": "ENTRY",
+    "frame": 129,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:22.160441",
+    "alert_id": 2,
+    "timestamp_readable": "2026-01-15 16:37:22"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 1,
+    "class_name": "person",
+    "bbox": [
+      495.60076904296875,
+      574.3720703125,
+      719.7474975585938,
+      1280.0
+    ],
+    "geolocation": {
+      "latitude": 6.175968946119868,
+      "longitude": 1.2141030281388028,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.175968946119868,1.2141030281388028"
+    },
+    "type": "ENTRY",
+    "frame": 156,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:26.186302",
+    "alert_id": 3,
+    "timestamp_readable": "2026-01-15 16:37:26"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 1,
+    "class_name": "person",
+    "bbox": [
+      503.4906005859375,
+      570.6380615234375,
+      718.7532958984375,
+      1276.0709228515625
+    ],
+    "geolocation": {
+      "latitude": 6.175961001368257,
+      "longitude": 1.2141056376273376,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.175961001368257,1.2141056376273376"
+    },
+    "type": "EXIT",
+    "frame": 161,
+    "message": "Sortie de zone_interdite",
+    "timestamp": "2026-01-15T16:37:28.029506",
+    "alert_id": 4,
+    "timestamp_readable": "2026-01-15 16:37:28"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 4,
+    "class_name": "backpack",
+    "bbox": [
+      498.607177734375,
+      649.86376953125,
+      628.980712890625,
+      841.660400390625
+    ],
+    "geolocation": {
+      "latitude": 6.175997719553899,
+      "longitude": 1.2140850879104266,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.175997719553899,1.2140850879104266"
+    },
+    "type": "ENTRY",
+    "frame": 175,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:30.385945",
+    "alert_id": 5,
+    "timestamp_readable": "2026-01-15 16:37:30"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 5,
+    "class_name": "person",
+    "bbox": [
+      331.3770751953125,
+      605.8698120117188,
+      351.9383544921875,
+      676.8551635742188
+    ],
+    "geolocation": {
+      "latitude": 6.175996201497496,
+      "longitude": 1.2140857426444813,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.175996201497496,1.2140857426444813"
+    },
+    "type": "ENTRY",
+    "frame": 182,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:31.321547",
+    "alert_id": 6,
+    "timestamp_readable": "2026-01-15 16:37:31"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 6,
+    "class_name": "person",
+    "bbox": [
+      332.3846435546875,
+      607.129150390625,
+      352.5400390625,
+      676.11669921875
+    ],
+    "geolocation": {
+      "latitude": 6.17600419519146,
+      "longitude": 1.2140750375277827,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.17600419519146,1.2140750375277827"
+    },
+    "type": "ENTRY",
+    "frame": 273,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:41.706989",
+    "alert_id": 7,
+    "timestamp_readable": "2026-01-15 16:37:41"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 7,
+    "class_name": "person",
+    "bbox": [
+      1.5886917114257812,
+      491.1402587890625,
+      253.7657470703125,
+      1247.470947265625
+    ],
+    "geolocation": {
+      "latitude": 6.17599220871187,
+      "longitude": 1.2140954004008255,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.17599220871187,1.2140954004008255"
+    },
+    "type": "ENTRY",
+    "frame": 336,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:49.221496",
+    "alert_id": 8,
+    "timestamp_readable": "2026-01-15 16:37:49"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 8,
+    "class_name": "person",
+    "bbox": [
+      0.1695556640625,
+      491.9761047363281,
+      558.806396484375,
+      1278.404052734375
+    ],
+    "geolocation": {
+      "latitude": 6.1760133242436,
+      "longitude": 1.2140915895317017,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.1760133242436,1.2140915895317017"
+    },
+    "type": "ENTRY",
+    "frame": 344,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:50.096417",
+    "alert_id": 9,
+    "timestamp_readable": "2026-01-15 16:37:50"
+  },
+  {
+    "zone": "zone_interdite",
+    "track_id": 9,
+    "class_name": "person",
+    "bbox": [
+      493.475341796875,
+      545.8551025390625,
+      720.0,
+      1278.386474609375
+    ],
+    "geolocation": {
+      "latitude": 6.1760222331987125,
+      "longitude": 1.2140821146506016,
+      "google_maps_link": "https://www.google.com/maps/search/?api=1&query=6.1760222331987125,1.2140821146506016"
+    },
+    "type": "ENTRY",
+    "frame": 422,
+    "message": "Zone interdite  - Acc\u00e8s non autoris\u00e9",
+    "timestamp": "2026-01-15T16:37:59.388081",
+    "alert_id": 10,
+    "timestamp_readable": "2026-01-15 16:37:59"
+  }
+]

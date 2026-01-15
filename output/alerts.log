@@ -1,0 +1,20 @@
+2026-01-15 16:37:11,729 - WARNING - ALERTE #1 - zone_interdite - person 0 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760011,1.2140934
+2026-01-15 16:37:22,160 - WARNING - ALERTE #2 - zone_interdite - person 2 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760256,1.2140894
+2026-01-15 16:37:26,186 - WARNING - ALERTE #3 - zone_interdite - person 1 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759689,1.2141030
+2026-01-15 16:37:28,029 - WARNING - ALERTE #4 - zone_interdite - person 1 - EXIT - Sortie de zone_interdite - GPS: 6.1759610,1.2141056
+2026-01-15 16:37:30,385 - WARNING - ALERTE #5 - zone_interdite - backpack 4 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759977,1.2140851
+2026-01-15 16:37:31,321 - WARNING - ALERTE #6 - zone_interdite - person 5 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759962,1.2140857
+2026-01-15 16:37:41,706 - WARNING - ALERTE #7 - zone_interdite - person 6 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760042,1.2140750
+2026-01-15 16:37:49,221 - WARNING - ALERTE #8 - zone_interdite - person 7 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759922,1.2140954
+2026-01-15 16:37:50,096 - WARNING - ALERTE #9 - zone_interdite - person 8 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760133,1.2140916
+2026-01-15 16:37:59,388 - WARNING - ALERTE #10 - zone_interdite - person 9 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760222,1.2140821
+2026-01-15 16:38:05,246 - WARNING - ALERTE #11 - zone_interdite - skateboard 10 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760075,1.2140832
+2026-01-15 16:38:06,608 - WARNING - ALERTE #12 - zone_interdite - handbag 11 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760093,1.2141031
+2026-01-15 16:38:15,149 - WARNING - ALERTE #13 - zone_interdite - person 12 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760102,1.2140885
+2026-01-15 17:07:36,290 - WARNING - ALERTE #1 - zone_interdite - person 0 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760064,1.2140865
+2026-01-15 17:07:55,074 - WARNING - ALERTE #2 - zone_interdite - person 2 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759933,1.2140988
+2026-01-15 17:08:04,660 - WARNING - ALERTE #3 - zone_interdite - person 1 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759818,1.2141200
+2026-01-15 17:08:06,925 - WARNING - ALERTE #4 - zone_interdite - person 1 - EXIT - Sortie de zone_interdite - GPS: 6.1759592,1.2141191
+2026-01-15 17:08:12,225 - WARNING - ALERTE #5 - zone_interdite - backpack 4 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1759962,1.2140887
+2026-01-15 17:08:14,829 - WARNING - ALERTE #6 - zone_interdite - person 5 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760054,1.2140840
+2026-01-15 17:08:50,489 - WARNING - ALERTE #7 - zone_interdite - person 6 - ENTRY - Zone interdite  - Accès non autorisé - GPS: 6.1760039,1.2140907
